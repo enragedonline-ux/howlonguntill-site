@@ -48,4 +48,8 @@ th{background:#eef2f1;font-size:13.5px}
 .footer-grid ul{list-style:none;padding:0;margin:0;font-size:14.5px}
 .footer-grid li{margin:5px 0}
 @media(max-width:760px){.cards{grid-template-columns:1fr}.footer-grid{grid-template-columns:1fr 1fr}.digit{min-width:76px}.digit b{font-size:24px}.nav{margin-left:0}}
+.ad{max-width:1020px;margin:30px auto 0;padding:0 20px;overflow:hidden}
+.ad>div:first-child{border:1px dashed var(--border);border-radius:10px;text-align:center;padding:22px;font-size:11px;color:var(--muted);letter-spacing:2px}
+.ad.is-empty{display:none}
+.ad iframe{display:block;margin:12px auto 0}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}

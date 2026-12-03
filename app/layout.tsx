@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
+import { AdsterraBanner728, AdsterraBanner320, AdsterraBanner300, AdsterraBanner468, AdsterraNative, AdsterraSocialBar, AdsterraPopunder } from "@/components/Adsterra";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -48,8 +49,13 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             </nav>
           </div>
         </header>
+        <AdsterraBanner728 />
         {children}
+        <AdsterraBanner320 />
+        <AdsterraBanner300 />
+        <AdsterraNative />
         <footer className="footer">
+          <AdsterraBanner468 />
           <div className="footer-grid">
             <div>
               <h4>Tools</h4>
@@ -101,6 +107,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             </p>
           </div>
         </footer>
+        <AdsterraSocialBar />
+        <AdsterraPopunder />
       </body>
     </html>
   );
