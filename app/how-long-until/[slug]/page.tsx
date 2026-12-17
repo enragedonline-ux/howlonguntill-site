@@ -13,7 +13,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const { slug } = await params;
   const q = parseMinuteSlug(slug);
   if (!q) return {};
-  return meta(`How Long Until ${q.label}? | HowLongUntill`, `Live countdown to the next ${q.label}, today or tomorrow, whichever comes first.`, `/how-long-until/${slug}`);
+  return meta(`How Long Until ${q.label}? Live Countdown Timer`, `See exactly how many hours, minutes and seconds are left until ${q.label} — a live ticking countdown updated every second. Free, no sign-up.`, `/how-long-until/${slug}`);
 }
 
 export default async function Page({ params }: { params: Promise<{ slug: string }> }) {
