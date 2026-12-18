@@ -2,7 +2,6 @@ import Link from "next/link";
 import { TOOLS, EVENTS, SITE_URL, faqLd } from "@/lib/site";
 import { BLOG_POSTS } from "@/lib/blog";
 import { HeroCountdown } from "@/components/widgets";
-import { AdsterraBanner160x300, AdsterraBanner160x600 } from "@/components/Adsterra";
 
 const FAQS = [
   { q: "Do these calculators use my local time?", a: "Interactive tools read the current time from your browser and convert wall times with IANA time zones. The server does not assume its own zone is yours." },
@@ -83,9 +82,7 @@ export default function Home() {
           ))}
         </div>
       </section>
-      <AdsterraBanner160x300 />
-      <AdsterraBanner160x600 />
-
+            
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "WebApplication", name: "HowLongUntill", url: `${SITE_URL}/`, applicationCategory: "UtilitiesApplication", operatingSystem: "Any", offers: { "@type": "Offer", price: "0", priceCurrency: "USD" } }) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLd(FAQS)) }} />
     </main>

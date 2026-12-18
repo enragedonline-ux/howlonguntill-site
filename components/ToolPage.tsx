@@ -73,6 +73,10 @@ export default function ToolPage({ title, intro, widget, path, related }: { titl
         {faqs.map((f) => (<details key={f.q}><summary>{f.q}</summary><p>{f.a}</p></details>))}
       </section>
       <section className="block">
+        <h2>Related content</h2>
+        <p>Looking for more ways to count time? Try our <Link href={`/${related[0].slug}`}>{related[0].name.toLowerCase()}</Link> for a quick answer, or use the <Link href={`/${related[1].slug}`}>{related[1].name.toLowerCase()}</Link> when you need a different calculation. Every tool on HowLongUntill is free, runs in your browser, and needs no account.</p>
+      </section>
+      <section className="block">
         <h2>Related tools</h2>
         <div className="cards">
           {related.map((r) => (<div className="card" key={r.slug}><h3><Link href={`/${r.slug}`}>{r.name}</Link></h3></div>))}

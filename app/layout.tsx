@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
-import { AdsterraBanner728, AdsterraBanner320, AdsterraBanner300, AdsterraBanner468, AdsterraNative, AdsterraSocialBar, AdsterraPopunder } from "@/components/Adsterra";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -32,6 +31,9 @@ function Logo() {
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en">
+      <head>
+        <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8468986107568263" crossOrigin="anonymous" />
+      </head>
       <body>
         <header className="header">
           <div className="header-inner">
@@ -46,17 +48,15 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               <Link href="/date-calculator">Date Calc</Link>
               <Link href="/countdown">Events</Link>
               <Link href="/blog">Blog</Link>
+              <Link href="/about-us">About Us</Link>
+              <Link href="/contact-us">Contact Us</Link>
+              <Link href="/privacy">Privacy Policy</Link>
             </nav>
           </div>
         </header>
-        <AdsterraBanner728 />
-        {children}
-        <AdsterraBanner320 />
-        <AdsterraBanner300 />
-        <AdsterraNative />
-        <footer className="footer">
-          <AdsterraBanner468 />
-          <div className="footer-grid">
+                {children}
+                                <footer className="footer">
+                    <div className="footer-grid">
             <div>
               <h4>Tools</h4>
               <ul>
@@ -93,10 +93,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               <ul>
                 <li><Link href="/about-us">About Us</Link></li>
                 <li><Link href="/contact-us">Contact Us</Link></li>
-                <li><Link href="/privacy">Privacy</Link></li>
+                <li><Link href="/privacy">Privacy Policy</Link></li>
                 <li><Link href="/terms">Terms</Link></li>
                 <li><Link href="/sitemap">Sitemap</Link></li>
-                <li><Link href="/sitemap.xml">Sitemap XML</Link></li>
                 <li><Link href="/llms.txt">LLMs.txt</Link></li>
               </ul>
             </div>
@@ -107,9 +106,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             </p>
           </div>
         </footer>
-        <AdsterraSocialBar />
-        <AdsterraPopunder />
-      </body>
+                      </body>
     </html>
   );
 }

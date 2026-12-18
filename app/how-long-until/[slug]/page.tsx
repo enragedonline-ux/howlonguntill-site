@@ -38,8 +38,9 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
       </p></section>
       <section className="block"><h2>Other minutes in this hour</h2><p className="muted">
         {sameHour.map((x) => (<span key={x.slug}><Link href={`/how-long-until/${x.slug}`}>{x.label}</Link> · </span>))}
-        See all 1,440 minute pages from the <Link href="/sitemap">sitemap page</Link> and <Link href="/sitemap.xml">sitemap.xml</Link>.
+        See all 1,440 minute pages from the <Link href="/sitemap">sitemap page</Link>.
       </p></section>
+      <section className="block"><h2>Related content</h2><p>Need a countdown to a custom time instead? Use our <Link href="/countdown-timer">countdown timer</Link> to pick any target, or check the <Link href="/how-long-until">how long until tool</Link> for dates as well as clock times. Both are free and update live every second.</p></section>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbLd([{ name: "Home", path: "/" }, { name: "How Long Until", path: "/how-long-until" }, { name: q.label, path: `/how-long-until/${slug}` }])) }} />
     </main>
   );
